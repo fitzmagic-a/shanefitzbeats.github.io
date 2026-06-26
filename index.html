@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shane Fitz Beats</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: white;
+        }
+        header {
+            padding: 40px;
+            text-align: center;
+            background: #111;
+            border-bottom: 1px solid #333;
+        }
+        h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+        .beat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+        .beat-card {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #333;
+        }
+        audio {
+            width: 100%;
+            margin-top: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Shane Fitz Beats</h1>
+    <p>Industry-quality beats. Instant delivery. Full creative control.</p>
+</header>
+
+<section class="beat-grid">
+    <div class="beat-card">
+        <h2>Beat Name 1</h2>
+        <audio controls>
+            <source src="beats/beat1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="beat-card">
+        <h2>Beat Name 2</h2>
+        <audio controls>
+            <source src="beats/beat2.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+</section>
+
+<footer>
+    © 2026 Shane Fitz Beats — All Rights Reserved
+</footer>
+
+</body>
+</html>
